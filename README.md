@@ -17,7 +17,7 @@ This project covers the first two phases of a penetration test:
 
 Together they show how an attacker moves from gathering public information to mapping a network, and what defenders can do to reduce that exposure.
 
-**Author:** Jahmir Vargas
+**Author:** SpicyMeatball41
 **Date:** 13-14 November 2026
 
 The full write-up is in [`REPORT.md`](REPORT.md) (also available as a PDF in this repo).
